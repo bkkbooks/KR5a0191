@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0191/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0191/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上玉清謝罪登真寶懺
+  date: '2015-08-28 23:40:42.364665'
+  source:
+    repository: kanripo
+    path: KR5a0191
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0191_000-ZTDZ.yaml, hash: 'sha256:ae656a9b116c80b98d6e4692af13acf7e7e167243abc8265975197873bf75672'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0191_000-ZTDZ.markers.yaml, hash: 'sha256:69e468024c68e237f374c0bc5b323618d176ac9daa888463799f20cba23b671c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0191_SJB_000-030510b
+    span:
+    - body
+    - 0
+    - 1318
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:5894d0c2fe75ba3c2539b83a5573b88ce61489632cd756af61bc4189e389c328
